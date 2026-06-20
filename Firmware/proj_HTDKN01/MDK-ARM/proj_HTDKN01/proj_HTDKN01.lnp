@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"proj_htdkn01\startup_stm32f407xx.o"
+"proj_htdkn01\main.o"
+"proj_htdkn01\stm32f4xx_it.o"
+"proj_htdkn01\stm32f4xx_hal_msp.o"
+"proj_htdkn01\stm32f4xx_hal_dac.o"
+"proj_htdkn01\stm32f4xx_hal_dac_ex.o"
+"proj_htdkn01\stm32f4xx_hal_rcc.o"
+"proj_htdkn01\stm32f4xx_hal_rcc_ex.o"
+"proj_htdkn01\stm32f4xx_hal_flash.o"
+"proj_htdkn01\stm32f4xx_hal_flash_ex.o"
+"proj_htdkn01\stm32f4xx_hal_flash_ramfunc.o"
+"proj_htdkn01\stm32f4xx_hal_gpio.o"
+"proj_htdkn01\stm32f4xx_hal_dma_ex.o"
+"proj_htdkn01\stm32f4xx_hal_dma.o"
+"proj_htdkn01\stm32f4xx_hal_pwr.o"
+"proj_htdkn01\stm32f4xx_hal_pwr_ex.o"
+"proj_htdkn01\stm32f4xx_hal_cortex.o"
+"proj_htdkn01\stm32f4xx_hal.o"
+"proj_htdkn01\stm32f4xx_hal_exti.o"
+"proj_htdkn01\stm32f4xx_hal_tim.o"
+"proj_htdkn01\stm32f4xx_hal_tim_ex.o"
+"proj_htdkn01\stm32f4xx_hal_uart.o"
+"proj_htdkn01\system_stm32f4xx.o"
+--strict --scatter "proj_HTDKN01\proj_HTDKN01.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "proj_HTDKN01.map" -o proj_HTDKN01\proj_HTDKN01.axf

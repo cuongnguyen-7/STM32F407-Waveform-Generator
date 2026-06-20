@@ -1,0 +1,84 @@
+# =========================
+# STM32CubeIDE / CubeMX
+# =========================
+
+# Build output
+**/Debug/
+**/Release/
+**/build/
+
+# Eclipse / CubeIDE metadata
+**/.settings/
+**/.project
+**/.cproject
+**/.classpath
+
+# CubeMX generated metadata
+**/.mxproject
+
+# Keep CubeMX configuration
+!**/*.ioc
+
+
+# =========================
+# Compiler output
+# =========================
+
+**/*.o
+**/*.d
+**/*.elf
+**/*.hex
+**/*.bin
+**/*.map
+**/*.list
+**/*.lst
+
+
+# =========================
+# Backup / Temporary files
+# =========================
+
+**/*~
+**/*.bak
+**/*.tmp
+**/*.swp
+
+
+# =========================
+# PC Application (C#)
+# =========================
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build output
+**/bin/
+**/obj/
+
+# User files
+*.user
+*.suo
+
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# KiCad
+# =========================
+
+# Temporary files
+*.lck
+*.bak
+
+# Autosave
+*-save.*
+
+# Backup files
+*.bck
